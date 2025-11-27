@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <title>Бронювання — Golden Swan</title>
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+  <style>
+    body {
+      background-color: #fffaf2;
+      font-family: "Segoe UI", Arial, sans-serif;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: hsl(38,70%,88%);
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 3px solid rgba(179,135,68,0.7);
+    }
+    header img { 
+        border-radius: 50%; 
+    }
+    nav a {
+      text-decoration: none;
+      color: hsla(35,35%,25%,0.95);
+      font-weight: bold;
+      margin: 0 10px;
+      transition: color 0.3s;
+    }
+    nav a:hover { 
+        color: #b28744;
+     }
+    main {
+      padding: 40px;
+      max-width: 700px;
+      margin: 20px auto;
+      background-color: rgba(255,255,250,0.95);
+      border: 2px solid #b28744;
+      border-radius: 12px;
+    }
+    h1 {
+      text-align: center;
+      color: #b28744;
+    }
+    form {
+      background: #fffdf8;
+      border: 1px solid #e3c88d;
+      border-radius: 10px;
+      padding: 20px;
+    }
+    label {
+      display: block;
+      font-weight: bold;
+      margin: 10px 0 5px;
+      color: #4b3b1f;
+    }
+    input, select {
+      width: 100%;
+      padding: 8px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+    button {
+      background-color: #b28744;
+      color: #fffaf2;
+      border: none;
+      border-radius: 6px;
+      padding: 10px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 15px;
+      width: 100%;
+      transition: background-color 0.3s;
+    }
+    button:hover { 
+        background-color: #8f6a34; 
+    }
+    footer {
+      background-color: hsl(38,60%,88%);
+      text-align: center;
+      padding: 15px;
+      border-top: 2px solid rgb(178,135,68);
+      font-size: 14px;
+    }
+    body.dark {
+        background-color: #1d1b16;
+        color: #eee0c5;
+    }
+
+    body.dark main {
+        background: #2a2720;
+        border-color: #d2b079;
+    }
+
+    body.dark header {
+        background: #3a342c;
+        border-bottom-color: #d2b079;
+    }
+
+    body.dark nav a {
+        color: #e5d2a4;
+    }
+
+    body.dark nav a:hover {
+        color: #ffcc88;
+    }
+
+    body.dark details {
+        background: #2a2720;
+        border-color: #d2b079;
+    }
+
+    body.dark summary {
+        color: #f0c98a;
+    }
+
+    body.dark .adv-list li {
+        background-color: #4a4236;
+        color: #f4e4c1;
+    }
+
+    body.dark footer {
+        background-color: #3a342c;
+    }
+
+    #theme-btn {
+        background: #b28744;
+        color: #fff;
+        padding: 8px 14px;
+        border-radius: 8px;
+        border: none;
+        cursor: pointer;
+        font-weight: bold;
+        transition: 0.3s;
+        flex-shrink: 0;
+        width: auto;
+        white-space: nowrap;
+    }
+    #theme-btn:hover {
+        background: #8c6d3a;
+    }
+    .snowflake {
+    color: #fff; 
+    position: absolute; 
+    top: -10px; 
+    transition: transform linear;
+    pointer-events: none;
+    font-size: 15px;
+}
+  </style>
+</head>
+<body>
+<header>
+  <a href="index.html"><img src="images/logo.png" alt="Golden Swan" width="80" height="80"></a>
+  <nav>
+    <a href="index.html">Головна</a> |
+    <a href="about.html">Про нас</a> |
+    <a href="services.html">Послуги</a> |
+    <a href="booking.html">Бронювання</a> |
+    <a href="profile.html">Особистий кабінет</a> |
+    <a href="contacts.html">Контакти</a>
+  </nav>
+  <button id="theme-btn">🌙 Темна тема</button>
+</header>
+<main>
+  <h1 id="form">Форма бронювання</h1>
+  <form>
+    <label>Ім’я:</label>
+    <input type="text" required>
+    <label>Email:</label>
+    <input type="email" required>
+    <label>Послуга:</label>
+    <select>
+      <option>Салон краси</option>
+      <option>Медитація та йога</option>
+      <option>Італійське кафе</option>
+      <option>Готель Golden Swan</option>
+    </select>
+    <label>Дата:</label>
+    <input type="date" required>
+    <label>Час:</label>
+    <input type="time">
+    <button type="submit">Підтвердити бронювання</button>
+  </form>
+  <p class="link-note">
+    Після бронювання ви можете переглянути свої записи у 
+    <a href="profile.html" title="Перейти в особистий кабінет">особистому кабінеті</a>.
+  </p>
+</main>
+<footer>
+  <p>© 2025 Golden Swan. Усі права захищено.</p>
+  <p>
+    Відвідайте нас у соцмережі: 
+    <a href="https://www.instagram.com/" target="_blank" title="Golden Swan в Instagram">
+      Instagram Golden Swan
+    </a>
+  </p>
+  </footer>
+  <script>
+const btn = document.getElementById("theme-btn");
+btn.addEventListener("click", () =>
+ {
+    document.body.classList.toggle("dark");
+
+    btn.textContent = document.body.classList.contains("dark")
+        ? "☀️ Світла тема"
+        : "🌙 Темна тема";
+});
+const SNOWFLAKE_COUNT = 100;
+const CONTAINER = document.body;
+const SNOWFLAKE_CHARACTER = '❅'; 
+function createSnowflake() {
+    const snowflake = document.createElement('div');
+    snowflake.classList.add('snowflake');
+    snowflake.innerHTML = SNOWFLAKE_CHARACTER;
+    const size = Math.random() * 15 + 10;
+    snowflake.style.fontSize = `${size}px`;
+    const startX = Math.random() * window.innerWidth;
+    snowflake.style.left = `${startX}px`;
+    const fallDuration = Math.random() * 10 + 5;
+    snowflake.style.transitionDuration = `${fallDuration}s`;
+    const swayDistance = Math.random() * 100 - 50;
+    snowflake.dataset.sway = swayDistance;
+    CONTAINER.appendChild(snowflake);
+    setTimeout(() => {
+        const finalY = window.innerHeight + 20; 
+        const finalX = startX + swayDistance;
+        snowflake.style.transform = `translate(${swayDistance}px, ${finalY}px)`;
+        snowflake.addEventListener('transitionend', () => {
+            snowflake.remove();
+        });
+    }, 50); 
+}
+function startSnowfall() {
+    function spawnSnowflake() {
+        createSnowflake();
+        const spawnDelay = 200; 
+        setTimeout(spawnSnowflake, spawnDelay);
+    }
+    for (let i = 0; i < SNOWFLAKE_COUNT; i++) {
+        setTimeout(createSnowflake, Math.random() * 10000);
+    }
+    spawnSnowflake();
+}
+document.addEventListener('DOMContentLoaded', startSnowfall);
+window.addEventListener('resize', () => {
+    document.querySelectorAll('.snowflake').forEach(s => s.remove());
+    startSnowfall();
+});
+</script>
+</main>
+</html>

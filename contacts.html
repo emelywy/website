@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>Контакти — Golden Swan</title>
+<link rel="icon" type="image/x-icon" href="images/favicon.ico">
+<style>
+    body { 
+	    background-color: #fffaf2; 
+	    font-family: "Segoe UI", Arial, sans-serif; 
+	    color: #333; 
+	    margin: 0; 
+	    padding: 0; 
+    }
+    header {
+        background-color: hsl(38,70%,88%);
+        padding: 12px 20px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    header img { 
+	    border-radius: 50%; 
+	}
+    nav a { 
+	    text-decoration: none; 
+		color: hsla(35,35%,25%,0.95); 
+		font-weight: bold; 
+		margin: 0 10px; 
+		transition: color 0.3s; 
+	}
+    nav a:hover { 
+	    color: #b28744; 
+	}
+    main { 
+	    padding: 40px; 
+		text-align: center; 
+		background-color: rgba(255,255,250,0.95);
+		border:2px solid #b28744;
+		border-radius:12px;
+	}
+    h1 { 
+	   color: #b28744; 
+	   margin-bottom: 20px;
+       text-align:center;	   
+	  }
+    form {
+      max-width: 500px;
+      margin: 30px auto;
+      background-color: #fffdf8;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-family: inherit;
+    }
+    button {
+        background-color: #d3a574;
+        color: #fff;
+        border: none;
+        border-radius: 5px;
+        padding: 10px 14 px;
+        width: 100%;
+        cursor: pointer;
+    }
+    button:hover { 
+	    background-color: #8f6a34; 
+	}
+    footer { 
+	    background-color: hsl(38,60%,88%); 
+		text-align: center; 
+		padding: 15px; 
+		font-size: 14px;
+		border-top:2px solid rgb(178,135,68);
+	}
+  body.dark {
+        background-color: #1d1b16;
+        color: #eee0c5;
+    }
+
+    body.dark main {
+        background: #2a2720;
+        border-color: #d2b079;
+    }
+
+    body.dark header {
+        background: #3a342c;
+        border-bottom-color: #d2b079;
+    }
+
+    body.dark nav a {
+        color: #e5d2a4;
+    }
+
+    body.dark nav a:hover {
+        color: #ffcc88;
+    }
+    body.dark details {
+        background: #2a2720;
+        border-color: #d2b079;
+    }
+    body.dark summary {
+        color: #f0c98a;
+    }
+    body.dark .adv-list li {
+        background-color: #4a4236;
+        color: #f4e4c1;
+    }
+    body.dark footer {
+        background-color: #3a342c;
+    }
+    #theme-btn {
+        background: #b28744;
+        color: #fff;
+        padding: 8px 14px;
+        border-radius: 8px;
+        border: none;
+        cursor: pointer;
+        font-weight: bold;
+        transition: 0.3s;
+        flex-shrink: 0;
+        width: auto;
+        white-space: nowrap;
+    }
+    #theme-btn:hover {
+        background: #8c6d3a;
+    }
+    .snowflake {
+    color: #fff; 
+    position: absolute; 
+    top: -10px; 
+    transition: transform linear;
+    pointer-events: none;
+    font-size: 15px;
+}
+</style>
+</head>
+<body>
+<header>
+    <img src="images/logo.png" alt="Golden Swan" width="80" height="80">
+    <nav>
+        <a href="index.html">Головна</a> |
+        <a href="about.html">Про нас</a> |
+        <a href="services.html">Послуги</a> |
+        <a href="booking.html">Бронювання</a> |
+        <a href="profile.html">Особистий кабінет</a> |
+        <a href="contacts.html">Контакти</a>
+    </nav>
+    <button id="theme-btn">🌙 Темна тема</button>
+</header>
+<main>
+  <h1>Контакти</h1>
+  <form>
+    <label>Ваше ім'я:</label>
+    <input type="text" placeholder="Введіть ім'я">
+    <label>Email:</label>
+    <input type="email" placeholder="example@gmail.com">
+    <label>Повідомлення:</label>
+    <textarea rows="4" placeholder="Напишіть повідомлення"></textarea>
+    <button>Надіслати</button>
+  </form>
+  <h3 style="text-align:center; margin-top:18px;">Ми на мапі:</h3>
+  <img src="images/map.png" alt="Карта" width="350" style="display:block; margin:12px auto; border-radius:10px;">
+  <dl style="max-width:600px; margin:30px auto; background:#fffaf2; border:2px solid #b28744; border-radius:12px; padding:20px 25px; box-shadow:0 3px 10px rgba(0,0,0,0.1); font-family:'Segoe UI', sans-serif; line-height:1.7;">
+  <dt style="color:#b28744; font-weight:bold;">📞 Телефон:</dt>
+  <dd style="margin-left:20px; color:#4b3b1f;">+380 67 123 45 67</dd>
+
+  <dt style="color:#b28744; font-weight:bold;">✉️ Email:</dt>
+  <dd style="margin-left:20px; color:#4b3b1f;">info@goldenswan.com</dd>
+
+  <dt style="color:#b28744; font-weight:bold;">📍 Адреса:</dt>
+  <dd style="margin-left:20px; color:#4b3b1f;">м. Київ, вул. Весняна, 32А</dd>
+</dl>
+</main>
+<footer>
+    <p>© 2025 Golden Swan. Усі права захищено.</p>
+    <p class="link-note" style="text-align:center; color:#4b3b1f;">
+  Повернутися на <a href="index.html" style="color:#b28744; font-weight:bold;">головну сторінку</a> або
+  написати нам у <a href="https://www.instagram.com/" target="_blank" style="color:#b28744; font-weight:bold;">Instagram</a>.
+</p>
+</footer>
+<script>
+const btn = document.getElementById("theme-btn");
+btn.addEventListener("click", () =>
+ {
+    document.body.classList.toggle("dark");
+
+    btn.textContent = document.body.classList.contains("dark")
+        ? "☀️ Світла тема"
+        : "🌙 Темна тема";
+});
+const SNOWFLAKE_COUNT = 100;
+const CONTAINER = document.body;
+const SNOWFLAKE_CHARACTER = '❅'; 
+function createSnowflake() {
+    const snowflake = document.createElement('div');
+    snowflake.classList.add('snowflake');
+    snowflake.innerHTML = SNOWFLAKE_CHARACTER;
+    const size = Math.random() * 15 + 10;
+    snowflake.style.fontSize = `${size}px`;
+    const startX = Math.random() * window.innerWidth;
+    snowflake.style.left = `${startX}px`;
+    const fallDuration = Math.random() * 10 + 5;
+    snowflake.style.transitionDuration = `${fallDuration}s`;
+    const swayDistance = Math.random() * 100 - 50;
+    snowflake.dataset.sway = swayDistance;
+    CONTAINER.appendChild(snowflake);
+    setTimeout(() => {
+        const finalY = window.innerHeight + 20; 
+        const finalX = startX + swayDistance;
+        snowflake.style.transform = `translate(${swayDistance}px, ${finalY}px)`;
+        snowflake.addEventListener('transitionend', () => {
+            snowflake.remove();
+        });
+    }, 50); 
+}
+function startSnowfall() {
+    function spawnSnowflake() {
+        createSnowflake();
+        const spawnDelay = 200; 
+        setTimeout(spawnSnowflake, spawnDelay);
+    }
+    for (let i = 0; i < SNOWFLAKE_COUNT; i++) {
+        setTimeout(createSnowflake, Math.random() * 10000);
+    }
+    spawnSnowflake();
+}
+document.addEventListener('DOMContentLoaded', startSnowfall);
+window.addEventListener('resize', () => {
+    document.querySelectorAll('.snowflake').forEach(s => s.remove());
+    startSnowfall();
+});
+</script>
+</body>
+</html>

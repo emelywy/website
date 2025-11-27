@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>Про нас — Golden Swan</title>
+<link rel="icon" type="image/x-icon" href="images/favicon.ico">
+<style>
+    body {
+        background-color: #fffaf2;
+        font-family: "Segoe UI", Arial, sans-serif;
+        color: rgb(51,51,51);
+        margin: 0;
+        padding: 0;
+    }
+    header {
+        background-color: hsl(38,70%,88%);
+        padding: 12px 20px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+		border-bottom: 3px solid rgba(179,135,68,0.7);
+    }
+    header img { border-radius: 50%; }
+    nav a {
+        text-decoration: none;
+        color:  hsla(35,35%,25%,0.95);
+        font-weight: bold;
+        margin: 0 10px;
+        transition: color 0.3s;
+    }
+    nav a:hover { color: #b28744; }
+    main {
+        padding: 40px;
+        text-align: center;
+		margin:0 auto;
+		background-color: rgba(255,255,250,0.95);
+		border:2px solid #b28744;
+		border-radius:12px;
+    }
+    h1 {
+        color: #b28744;
+		text-align:center;
+        margin-bottom: 20px;
+    }
+    p {
+        max-width: 800px;
+        margin: 0 auto;
+        line-height: 1.6;
+        text-align: justify;
+    }
+    .login-link {
+        margin-top: 30px;
+        text-align: center;
+        font-size: 16px;
+    }
+    .login-link a {
+        color: rgb(178,135,68);
+        font-weight: bold;
+        text-decoration: none;
+    }
+    .login-link a:hover {
+	    color: hsl(35,60%,40%);
+        text-decoration: underline;
+    }
+    footer {
+        background-color: hsl(38,60%,88%);
+        text-align: center;
+        padding: 15px;
+        font-size: 14px;
+        margin-top: 40px;
+		border-top:2px solid rgb(178,135,68);
+    }
+    footer a { 
+	    color: #4b3b1f; 
+		text-decoration: none; 
+		font-weight: bold; 
+	}
+    footer a:hover { 
+	    color: #b28744;
+	}
+   body.dark {
+        background-color: #1d1b16;
+        color: #eee0c5;
+    }
+
+    body.dark main {
+        background: #2a2720;
+        border-color: #d2b079;
+    }
+
+    body.dark header {
+        background: #3a342c;
+        border-bottom-color: #d2b079;
+    }
+
+    body.dark nav a {
+        color: #e5d2a4;
+    }
+
+    body.dark nav a:hover {
+        color: #ffcc88;
+    }
+
+    body.dark details {
+        background: #2a2720;
+        border-color: #d2b079;
+    }
+
+    body.dark summary {
+        color: #f0c98a;
+    }
+
+    body.dark .adv-list li {
+        background-color: #4a4236;
+        color: #f4e4c1;
+    }
+
+    body.dark footer {
+        background-color: #3a342c;
+    }
+
+    #theme-btn {
+        background: #b28744;
+        color: #fff;
+        padding: 8px 14px;
+        border-radius: 8px;
+        border: none;
+        cursor: pointer;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+    #theme-btn:hover {
+        background: #8c6d3a;
+    }
+    .snowflake {
+    color: #fff; 
+    position: absolute; 
+    top: -10px; 
+    transition: transform linear;
+    pointer-events: none;
+    font-size: 15px;
+}
+</style>
+</head>
+<body>
+<header>
+    <img src="images/logo.png" alt="Golden Swan" width="80" height="80">
+    <nav>
+        <a href="index.html">Головна</a> |
+        <a href="about.html">Про нас</a> |
+        <a href="services.html">Послуги</a> |
+        <a href="booking.html">Бронювання</a> |
+        <a href="profile.html">Особистий кабінет</a> |
+        <a href="contacts.html">Контакти</a>
+    </nav>
+     <button id="theme-btn">🌙 Темна тема</button>
+</header>
+<main>
+    <h1>Про нас</h1>
+    <p>Golden Swan — це простір гармонії, комфорту і турботи про кожного клієнта. Ми об’єднуємо найкращі сервіси: готель, салон краси, кафе та центр медитації. Наша мета — створювати ідеальні моменти для вашого відпочинку, релаксу та натхнення.</p>
+    <div class="login-link">
+        <p>Ще не маєте акаунта? <a href="login.html">Увійдіть або створіть профіль</a></p>
+    </div>
+    <details style="max-width:700px; margin:30px auto; background:#fffaf2; border:2px solid #b28744; border-radius:12px; padding:15px; box-shadow:0 3px 10px rgba(0,0,0,0.1);">
+  <summary style="cursor:pointer; color:#b28744; font-weight:bold; font-size:18px; text-align:center;">
+    ✨ Переваги Golden Swan
+  </summary>
+
+  <ul style="list-style-type: none; padding: 15px; margin-top: 15px;">
+    <li style="background-color:#f6e6c5; margin:10px 0; padding:10px 14px; border-radius:8px; color:#4b3b1f; font-weight:500; transition: background-color 0.3s, transform 0.3s;">
+      💅🏻 Професійні майстри та інструктори
+    </li>
+    <li style="background-color:#fff4d8; margin:10px 0; padding:10px 14px; border-radius:8px; color:#4b3b1f; font-weight:500; transition: background-color 0.3s, transform 0.3s;">
+      🕯 Атмосфера спокою та розкоші
+    </li>
+    <li style="background-color:#f6e6c5; margin:10px 0; padding:10px 14px; border-radius:8px; color:#4b3b1f; font-weight:500; transition: background-color 0.3s, transform 0.3s;">
+      💫 Зручна система бронювання
+    </li>
+  </ul>
+</details>
+</main>
+<footer>
+    <p>© 2025 Golden Swan. Усі права захищено.</p>
+    <p class="link-note" style="text-align:center; margin-top:18px; color:#4b3b1f;">
+  Хочете дізнатися більше? <a href="contacts.html" style="color:#b28744; font-weight:bold;">Зв’яжіться з нами</a>
+  або перегляньте наш заклад на <a href="https://maps.google.com" target="_blank" style="color:#b28744; font-weight:bold;">Google Maps</a>.
+</p>
+</footer>
+<script>
+const btn = document.getElementById("theme-btn");
+btn.addEventListener("click", () =>
+ {
+    document.body.classList.toggle("dark");
+
+    btn.textContent = document.body.classList.contains("dark")
+        ? "☀️ Світла тема"
+        : "🌙 Темна тема";
+});
+const SNOWFLAKE_COUNT = 100;
+const CONTAINER = document.body;
+const SNOWFLAKE_CHARACTER = '❅'; 
+function createSnowflake() {
+    const snowflake = document.createElement('div');
+    snowflake.classList.add('snowflake');
+    snowflake.innerHTML = SNOWFLAKE_CHARACTER;
+    const size = Math.random() * 15 + 10;
+    snowflake.style.fontSize = `${size}px`;
+    const startX = Math.random() * window.innerWidth;
+    snowflake.style.left = `${startX}px`;
+    const fallDuration = Math.random() * 10 + 5;
+    snowflake.style.transitionDuration = `${fallDuration}s`;
+    const swayDistance = Math.random() * 100 - 50;
+    snowflake.dataset.sway = swayDistance;
+    CONTAINER.appendChild(snowflake);
+    setTimeout(() => {
+        const finalY = window.innerHeight + 20; 
+        const finalX = startX + swayDistance;
+        snowflake.style.transform = `translate(${swayDistance}px, ${finalY}px)`;
+        snowflake.addEventListener('transitionend', () => {
+            snowflake.remove();
+        });
+    }, 50); 
+}
+function startSnowfall() {
+    function spawnSnowflake() {
+        createSnowflake();
+        const spawnDelay = 200; 
+        setTimeout(spawnSnowflake, spawnDelay);
+    }
+    for (let i = 0; i < SNOWFLAKE_COUNT; i++) {
+        setTimeout(createSnowflake, Math.random() * 10000);
+    }
+    spawnSnowflake();
+}
+document.addEventListener('DOMContentLoaded', startSnowfall);
+window.addEventListener('resize', () => {
+    document.querySelectorAll('.snowflake').forEach(s => s.remove());
+    startSnowfall();
+});
+</script>
+</body>
+</html>

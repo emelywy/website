@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>Наші послуги — Golden Swan</title>
+<link rel="icon" type="image/x-icon" href="images/favicon.ico">
+<style>
+    body {
+        background-color: #fffaf2;
+        font-family: "Segoe UI", Arial, sans-serif;
+        color: rgb(51,51,51);
+        margin: 0;
+        padding: 0;
+    }
+    header {
+        background-color: hsl(38,70%,88%);
+        padding: 12px 20px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+		border-bottom:3px solid rgba(179,135,68,0.7);
+    }
+    header img {
+        border-radius: 50%;
+    }
+    nav a {
+        text-decoration: none;
+        color: hsla(35,35%,25%,0.95);
+        font-weight: bold;
+        margin: 0 10px;
+        transition: color 0.3s;
+    }
+    nav a:hover {
+        color: #b28744;
+    }
+    hr {
+        border: none;
+        border-top: 2px solid #e3c88d;
+        margin: 15px 0;
+    }
+    main {
+        padding: 20px 40px;
+    }
+
+    h1 {
+        text-align: center;
+        color: #b28744;
+        margin-bottom: 30px;
+    }
+    section {
+        margin-bottom: 50px;
+		background-color: rgba(255,250,242,0.9);
+		border:2px solid #b28744;
+		border-radius:10px;
+		padding:18px;
+    }
+    section h2 {
+        color: hsl(30,25%,30%);
+        border-bottom: 2px solid rgba(179,135,68,0.35);
+        padding-bottom: 6px;
+    }
+    section div {
+        text-align: center;
+        margin: 15px 0;
+    }
+    section img {
+        border-radius: 10px;
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+    section img:hover {
+        transform: scale(1.05);
+        box-shadow: 0 6px 14px rgba(0,0,0,0.12);
+    }
+    section p {
+        line-height: 1.6;
+        text-align: justify;
+        max-width: 800px;
+        margin: 10px auto;
+    }
+    section a {
+        color: #8c6d3a;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    section a:hover {
+        color: #b28744;
+        text-decoration: underline;
+    }
+    footer {
+        background-color: hsl(38,60%,88%);
+        text-align: center;
+        padding: 15px;
+        font-size: 14px;
+		border-top:2px solid rgb(178,135,68);
+    }
+    footer a {
+        color: #4b3b1f;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    footer a:hover {
+        color: #b28744;
+    }
+body.dark {
+    background-color: #1b1b1b;
+    color: #f2e9d8;
+}
+
+body.dark header {
+    background-color: #2a2a2a;
+    border-bottom: 3px solid #8c6d3a;
+}
+
+body.dark nav a {
+    color: #e0c99c;
+}
+
+body.dark section {
+    background-color: #2d2d2d;
+    border-color: #8c6d3a;
+}
+
+body.dark footer {
+    background-color: #2a2a2a;
+    border-top: 2px solid #8c6d3a;
+    color: #d8c7a0;
+}
+
+body.dark a {
+    color: #d8b46a;
+}
+details li, details dt, details dd {
+    transition: transform 0.25s ease, color 0.25s ease;
+}
+details li:hover,
+details dt:hover,
+details dd:hover {
+    transform: scale(1.05);
+    color: #b28744;
+}
+.snowflake {
+    color: #fff; 
+    position: absolute; 
+    top: -10px; 
+    transition: transform linear;
+    pointer-events: none;
+    font-size: 15px;
+}
+</style>
+</head>
+<body>
+<header>
+    <img src="images/logo.png" alt="Golden Swan" width="80" height="80" title="Golden Swan">
+    <nav>
+        <a href="index.html" title="Перейти на головну">Головна</a> |
+        <a href="about.html" title="Дізнатися про нас">Про нас</a> |
+        <a href="services.html" title="Переглянути послуги">Послуги</a> |
+        <a href="booking.html" title="Сторінка бронювання">Бронювання</a> |
+        <a href="profile.html" title="Особистий кабінет">Особистий кабінет</a> |
+        <a href="contacts.html" title="Контакти">Контакти</a>
+    </nav>
+    <button id="theme-btn">🌙 Темна тема</button>
+</header>
+<main>
+    <h1>Наші послуги</h1>
+    <details style="max-width:800px; margin:30px auto; background:#fffaf2; border:2px solid #b28744; border-radius:10px; padding:15px;">
+  <summary style="cursor:pointer; color:#b28744; font-weight:bold; font-size:18px;">
+    ⚖️ Порівняльна таблиця наших послуг
+  </summary>
+  <div style="margin-top:20px;">
+    <h2 style="text-align:center; color:#b28744;">Порівняльна таблиця наших послуг</h2>
+    <table style="width:100%; border-collapse:collapse; margin-bottom:20px;">
+      <tr style="background-color:#f6e6c5;">
+        <th>Послуга</th>
+        <th>Тривалість</th>
+        <th>Середня ціна</th>
+      </tr>
+      <tr>
+        <td>Італійське кафе</td>
+        <td>2 години</td>
+        <td>від 300 грн</td>
+      </tr>
+      <tr style="background-color:#f8f4e9;">
+        <td>Салон краси</td>
+        <td>1,5 години</td>
+        <td>від 500 грн</td>
+      </tr>
+      <tr>
+        <td>Готель «Мрія»</td>
+        <td>доба</td>
+        <td>від 1200 грн</td>
+      </tr>
+      <tr style="background-color:#f8f4e9;">
+        <td>Медитація та йога</td>
+        <td>1 година</td>
+        <td>від 250 грн</td>
+      </tr>
+    </table>
+  </div>
+</details>
+<details style="max-width:800px; margin:20px auto; background:#fffaf2; border:2px solid #b28744; border-radius:10px; padding:12px;">
+      <summary style="cursor:pointer; color:#b28744; font-weight:bold; font-size:18px;">
+        🧐 Як замовити послугу
+      </summary>
+      <ol style="margin-top:15px; line-height:1.6;">
+        <li>Оберіть категорію послуг (кафе, салон, готель або йога).</li>
+        <li>Перейдіть на сторінку з детальною інформацією.</li>
+        <li>Натисніть «Детальніше / Записатись».</li>
+        <li>Заповніть форму бронювання.</li>
+        <li>Очікуйте підтвердження від адміністратора.</li>
+      </ol>
+    </details>
+    <details style="max-width:800px; margin:20px auto; background:#fffaf2; border:2px solid #b28744; border-radius:10px; padding:12px;">
+      <summary style="cursor:pointer; color:#b28744; font-weight:bold; font-size:18px;">
+        🧩 Короткий опис послуг
+      </summary>
+      <dl style="margin-top:15px;">
+        <dt style="color:#b28744; font-weight:bold;">Кафе:</dt>
+        <dd>Ароматна кава, десерти, легка музика — ідеально для зустрічей.</dd>
+        <dt style="color:#b28744; font-weight:bold;">Салон краси:</dt>
+        <dd>Догляд за волоссям, шкірою, нігтями та SPA-процедури.</dd>
+        <dt style="color:#b28744; font-weight:bold;">Готель:</dt>
+        <dd>Комфортні номери та сніданок «шведський стіл».</dd>
+        <dt style="color:#b28744; font-weight:bold;">Медитація:</dt>
+        <dd>Йога, дихальні практики, повне відновлення балансу.</dd>
+      </dl>
+    </details>
+    <section>
+        <h2>Італійське кафе</h2>
+        <div>
+            <a href="cafe.html" title="Перейти на сторінку Італійське кафе">
+                <img src="images/cafe.png" alt="Італійське кафе" width="300" height="180" title="Італійське кафе">
+            </a>
+        </div>
+        <p>Атмосферне кафе у стилі італійських вуличок: свіжообсмажена кава, десерти ручної роботи та домашня випічка. Ідеально підходить для ранкових зустрічей, романтичних побачень та невеликих компаній.</p>
+        <p><a href="cafe.html" title="Детальніше про Італійське кафе">Детальніше / Замовити</a></p>
+    </section>
+    <hr>
+    <section>
+        <h2>Салон краси</h2>
+        <div>
+            <a href="beautyspace.html" title="Перейти на сторінку Салон краси">
+                <img src="images/beautyspace.png" alt="Салон краси" width="300" height="180" title="Салон краси">
+            </a>
+        </div>
+        <p>Сучасний салон краси з професійними майстрами: стрижки, фарбування, манікюр, SPA-процедури та косметологічні послуги. Ми пропонуємо індивідуальний підхід та пакети послуг для святкових подій.</p>
+        <p><a href="beautyspace.html" title="Детальніше про Салон краси">Детальніше / Записатись</a></p>
+    </section>
+    <hr>
+    <section>
+        <h2>Готель «Мрія»</h2>
+        <div>
+            <a href="hotel.html" title="Перейти на сторінку Готель Мрія">
+                <img src="images/hotel.png" alt="Готель Мрія" width="300" height="180" title="Готель Мрія">
+            </a>
+        </div>
+        <p>Комфортний готель у центральній частині міста з відремонтованими номерами, сніданками «шведський стіл» та додатковими сервісами. Ідеально підходить для відпочинку та бізнес-поїздок.</p>
+        <p><a href="hotel.html" title="Детальніше про Готель Мрія">Детальніше / Бронювати номер</a></p>
+    </section>
+    <hr>
+    <section>
+        <h2>Медитація</h2>
+        <div>
+            <a href="joga.html" title="Перейти на сторінку Медитація і йога">
+                <img src="images/joga.png" alt="Медитація та йога" width="300" height="180" title="Медитація та йога">
+            </a>
+        </div>
+        <p>Заняття йоги та медитації у затишному просторі з досвідченими інструкторами. Практики для зняття стресу, покращення дихання та гнучкості тіла. Підходить як для початківців, так і для досвідчених.</p>
+        <p><a href="joga.html" title="Детальніше про Медитацію">Детальніше / Записатись</a></p>
+    </section>
+</main>
+<footer>
+    <p>© 2025 Golden Swan. Усі права захищено.</p>
+    <p><a href="index.html" title="Повернутися на головну">На головну</a></p>
+    <p class="link-note" style="text-align:center; margin-top:25px; color:#4b3b1f;">
+  Оберіть потрібну послугу та <a href="booking.html" style="color:#b28744; font-weight:bold;">забронюйте її онлайн</a>.
+  Слідкуйте за нашими новинами у <a href="https://www.instagram.com/" target="_blank" style="color:#b28744; font-weight:bold;">Instagram</a>.
+</p>
+</footer>
+<script>
+const btn = document.getElementById("theme-btn");
+btn.addEventListener("click", () =>
+ {
+    document.body.classList.toggle("dark");
+    btn.textContent = document.body.classList.contains("dark")
+        ? "☀️ Світла тема"
+        : "🌙 Темна тема";
+});
+const SNOWFLAKE_COUNT = 100;
+const CONTAINER = document.body;
+const SNOWFLAKE_CHARACTER = '❅'; 
+function createSnowflake() {
+    const snowflake = document.createElement('div');
+    snowflake.classList.add('snowflake');
+    snowflake.innerHTML = SNOWFLAKE_CHARACTER;
+    const size = Math.random() * 15 + 10;
+    snowflake.style.fontSize = `${size}px`;
+    const startX = Math.random() * window.innerWidth;
+    snowflake.style.left = `${startX}px`;
+    const fallDuration = Math.random() * 10 + 5;
+    snowflake.style.transitionDuration = `${fallDuration}s`;
+    const swayDistance = Math.random() * 100 - 50;
+    snowflake.dataset.sway = swayDistance;
+    CONTAINER.appendChild(snowflake);
+    setTimeout(() => {
+        const finalY = window.innerHeight + 20; 
+        const finalX = startX + swayDistance;
+        snowflake.style.transform = `translate(${swayDistance}px, ${finalY}px)`;
+        snowflake.addEventListener('transitionend', () => {
+            snowflake.remove();
+        });
+    }, 50); 
+}
+function startSnowfall() {
+    function spawnSnowflake() {
+        createSnowflake();
+        const spawnDelay = 200; 
+        setTimeout(spawnSnowflake, spawnDelay);
+    }
+    for (let i = 0; i < SNOWFLAKE_COUNT; i++) {
+        setTimeout(createSnowflake, Math.random() * 10000);
+    }
+    spawnSnowflake();
+}
+document.addEventListener('DOMContentLoaded', startSnowfall);
+window.addEventListener('resize', () => {
+    document.querySelectorAll('.snowflake').forEach(s => s.remove());
+    startSnowfall();
+});
+</script>
+</body>
+</html>

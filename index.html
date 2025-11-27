@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="utf-8">
+    <title>Golden Swan</title>
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <style>
+        body {
+		    background-color: #fffaf2;
+            font-family: 'Segoe UI', sans-serif;
+            color: rgb(51, 51, 51);
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            text-align: center;
+            background-color: hsl(38, 70%, 88%);
+            padding: 15 px 20px;
+			border-bottom: 3px solid rgba(179, 135, 68, 0.7);
+        }
+
+        nav a {
+            color: hsla(35, 40%, 30%, 0.9);;
+            text-decoration: none;
+            margin: 0 10px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: rgb(178, 135, 68);
+        }
+
+        main {
+            text-align: center;
+            max-width: 800px;
+            margin: 40px auto;
+            background-color: rgba(255, 255, 250, 0.9);
+            border: 2px solid #b28744;
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);;
+        }
+
+        section {
+            margin-top: 30px;
+        }
+
+        table {
+            margin: 0 auto;
+            border-collapse: separate;
+            border-spacing: 20px;
+        }
+
+        td {
+            border: 2px solid #f1e3c4;
+            border-radius: 10px;
+            padding: 10px;
+            background-color: #fff9ed;
+        }
+
+        footer {
+            background-color: hsl(38, 60%, 88%);
+            border-top: 3px solid rgb(178, 135, 68);
+            text-align: center;
+            padding: 10px;
+            color: #4b3b1f;
+        }
+        body.dark {
+            background-color: #1f1c17;
+            color: #eee0c5;
+        }
+
+        body.dark header {
+            background-color: #3a342c;
+            border-bottom-color: #d2b079;
+        }
+
+        body.dark nav a {
+            color: #f0d9a8;
+        }
+
+        body.dark nav a:hover {
+            color: #ffcf87;
+        }
+
+        body.dark main {
+            background-color: #2a2720;
+            border-color: #d2b079;
+        }
+
+        body.dark td {
+            background-color: #3a352d;
+            border-color: #d2b079;
+        }
+
+        body.dark footer {
+            background-color: #3a342c;
+            color: #f0d9a8;
+        }
+
+        body.dark #theme-btn {
+            background:#d2b079;
+            color:#2a2720;
+        }
+        .snowflake {
+    color: #fff; 
+    position: absolute; 
+    top: -10px; 
+    transition: transform linear;
+    pointer-events: none;
+    font-size: 15px;
+}
+    </style>
+</head>
+<body>
+    <header>
+        <img src="images/logo.png" alt="Golden Swan" width="80" height="80" style="border-radius:50%; border: 2px solid #d4af37;" title="Golden Swan">
+        <h1 title="Головна сторінка">Golden Swan</h1>
+        <nav>
+            <a href="index.html" title="Перейти на головну">Головна</a> |
+            <a href="about.html" title="Дізнатися про нас">Про нас</a> |
+            <a href="services.html" title="Переглянути послуги">Послуги</a> |
+            <a href="booking.html" title="Забронювати">Бронювання</a> |
+            <a href="profile.html" title="Увійти або відкрити особистий кабінет">Особистий кабінет</a> |
+            <a href="contacts.html" title="Наші контакти">Контакти</a>
+        </nav>
+        <hr>
+        <button id="theme-btn">🌙 Темна тема</button>
+    </header>
+
+    <main>
+        <h2 style="color:#856d4d;">Ласкаво просимо до сервісу бронювання Golden Swan</h2>
+        <p>Знаходьте та бронюйте все, що Вас цікавить!</p>
+
+        <section>
+            <h3>Пошук</h3>
+            <input type="text" placeholder="Введіть місце або дату" style="padding:8px; border:1px solid #d4af37; border-radius:5px;">
+            <button style="background-color:#d4af37; color:white; border:none; padding:8px 12px; border-radius:5px;">Шукати</button>
+        </section>
+
+        <section>
+            <h3>Популярні пропозиції</h3>
+            <p>Оберіть найкращі варіанти для відпочинку просто зараз:</p>
+
+            <table>
+                <tr>
+                    <td align="center">
+                        <a href="cafe.html" title="Переглянути італійське кафе">
+                            <img src="images/cafe.png" alt="Італійське кафе" width="250" height="160" style="border-radius:8px;"><br>
+                            Італійське кафе
+                        </a>
+                    </td>
+                    <td align="center">
+                        <a href="beautyspace.html" title="Переглянути салон краси">
+                            <img src="images/beautyspace.png" alt="Салон краси" width="250" height="160" style="border-radius:8px;"><br>
+                            Салон краси
+                        </a>
+                    </td>
+                </tr>
+                <tr>
+                    <td align="center">
+                        <a href="hotel.html" title="Переглянути готель Мрія">
+                            <img src="images/hotel.png" alt="Готель Мрія" width="250" height="160" style="border-radius:8px;"><br>
+                            Готель «Мрія»
+                        </a>
+                    </td>
+                    <td align="center">
+                        <a href="joga.html" title="Переглянути сторінку медитації">
+                            <img src="images/joga.png" alt="Медитація" width="250" height="160" style="border-radius:8px;"><br>
+                            Медитація
+                        </a>
+                    </td>
+                </tr>
+            </table>
+        </section>
+    </main>
+    <footer>
+        <hr>
+        <p>&copy; 2025 Golden Swan Booking. Всі права захищено.</p>
+        <p>
+    Відвідайте нас у соцмережі: 
+    <a href="https://www.instagram.com/" target="_blank" title="Golden Swan в Instagram">
+      Instagram Golden Swan
+    </a>
+  </p>
+    </footer>
+    <script>
+const btn = document.getElementById("theme-btn");
+btn.addEventListener("click", () => 
+{
+    document.body.classList.toggle("dark");
+    btn.textContent = document.body.classList.contains("dark")
+        ? "☀️ Світла тема"
+        : "🌙 Темна тема";
+});
+const SNOWFLAKE_COUNT = 100;
+const CONTAINER = document.body;
+const SNOWFLAKE_CHARACTER = '❅'; 
+function createSnowflake() {
+    const snowflake = document.createElement('div');
+    snowflake.classList.add('snowflake');
+    snowflake.innerHTML = SNOWFLAKE_CHARACTER;
+    const size = Math.random() * 15 + 10;
+    snowflake.style.fontSize = `${size}px`;
+    const startX = Math.random() * window.innerWidth;
+    snowflake.style.left = `${startX}px`;
+    const fallDuration = Math.random() * 10 + 5;
+    snowflake.style.transitionDuration = `${fallDuration}s`;
+    const swayDistance = Math.random() * 100 - 50;
+    snowflake.dataset.sway = swayDistance;
+    CONTAINER.appendChild(snowflake);
+    setTimeout(() => {
+        const finalY = window.innerHeight + 20; 
+        const finalX = startX + swayDistance;
+        snowflake.style.transform = `translate(${swayDistance}px, ${finalY}px)`;
+        snowflake.addEventListener('transitionend', () => {
+            snowflake.remove();
+        });
+    }, 50); 
+}
+function startSnowfall() {
+    function spawnSnowflake() {
+        createSnowflake();
+        const spawnDelay = 200; 
+        setTimeout(spawnSnowflake, spawnDelay);
+    }
+    for (let i = 0; i < SNOWFLAKE_COUNT; i++) {
+        setTimeout(createSnowflake, Math.random() * 10000);
+    }
+    spawnSnowflake();
+}
+document.addEventListener('DOMContentLoaded', startSnowfall);
+window.addEventListener('resize', () => {
+    document.querySelectorAll('.snowflake').forEach(s => s.remove());
+    startSnowfall();
+});
+</script>
+</body>
+</html>
